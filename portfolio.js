@@ -45,3 +45,28 @@ exitNftModal.addEventListener("click", () => {
 onlineFoodMOdalLink.addEventListener("click", () => {
     nftModal.style.display = "block"
 })
+// ==========================================================================
+
+const travel = document.getElementById("nft-dashboard-modal-3")
+const exitTravel = document.getElementById("travel-exit")
+const onlineTravelLink = document.getElementById("online-food-link-3")
+
+exitTravel.addEventListener("click", () => {
+    travel.style.display = "none"
+})
+
+onlineTravelLink.addEventListener("click", () => {
+    travel.style.display = "block"
+})
+
+
+
+
+
+
+
+
+
+
+
+
