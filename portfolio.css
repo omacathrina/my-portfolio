@@ -51,7 +51,7 @@
     width: 20px;
     height: 20px;
     display: flex; 
-    gap: 120px;  
+    gap: 100px;  
 }
 .straight-img img {
     width: 100%;
@@ -882,7 +882,7 @@ transition: .5s ease-in-out;
 }
 .my-des-text >p {
     color: rgba(0, 0, 0, 0.815);
-    font-size: 17px;
+    font-size: 16px;
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 .my-des-line {
@@ -1678,6 +1678,41 @@ textarea {
     background-color: white;
 }
 
+/* ANOTHER MODAL 3 */
+#nft-dashboard-modal-3 {
+    width: 100%;
+    height: 100vh;
+    background-color: green;
+    position: absolute;
+    top: 0;
+    display: none;
+}
+
+#modal-exit3 {
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+}
+
+/* ANOTHER MODAL 1 */
+#second-dashboard-model-1 {
+    width: 100%;
+    height: 100vh;
+    background-color: purple;
+    position: absolute;
+    top: 0;
+    display: none;
+}
+
+/* ANOTHER MODAL 2 */
+#second-dashboard-model-2 {
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+    position: absolute;
+    top: 0;
+    display: none;
+}
 
 
 
